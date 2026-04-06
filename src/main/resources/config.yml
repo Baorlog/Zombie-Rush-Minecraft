@@ -1,0 +1,78 @@
+target-total-zombies: 200
+bell-spawn-count: 200
+bell-spawn-delay-ticks: 40
+time-lock-mode: night
+always-night: true
+check-interval-ticks: 10
+spawn-batch-per-tick: 50
+spawn-world: ""
+spawn-x: -264.0
+spawn-y: 64.0
+spawn-z: -34.0
+spider-spawn-x: -182.0
+spider-spawn-y: 77.0
+spider-spawn-z: -44.0
+spawn-spread-radius: 2.0
+
+grenades:
+  frag:
+    fuse-ticks: 60
+    explosion-power: 4.8
+    player-damage-max: 16.0
+    player-damage-min: 2.0
+  pipe:
+    fuse-ticks: 120
+    explosion-power: 5.2
+    player-damage-max: 18.0
+    player-damage-min: 2.5
+    beep-interval-ticks: 8
+    aggro-radius: 28.0
+    pull-strength: 0.12
+    zombie-steer-min-strength: 0.025
+    zombie-steer-strength: 0.11
+    zombie-min-horizontal-speed: 0.24
+    zombie-max-horizontal-speed: 0.42
+  molotov:
+    fuse-ticks: 24
+    radius: 3.0
+    burn-duration-ticks: 100
+    entity-fire-ticks: 100
+    direct-damage: 2.0
+
+chain-boost:
+  enabled: true
+  air-steering-enabled: true
+  radius: 1.2
+  ground-radius: 1.2
+  air-radius: 0.7
+  trigger-neighbors-ground: 3
+  trigger-neighbors-air: 1
+  cooldown-ticks: 2
+  cooldown-ground-ticks: 1
+  cooldown-air-ticks: 1
+  ground-stuck-ticks-required: 1
+  ground-stuck-distance-squared: 0.01
+  ground-power-max-neighbors: 10
+  horizontal-ground: 0.05
+  vertical-ground-min: 0.58
+  vertical-ground: 1.05
+  horizontal-air: 0.008
+  vertical-air: 0.58
+  max-y-velocity: 3.80
+  max-world-y: -1.0
+  extra-cooldown-per-10y: 0
+  near-target-y-threshold: -1.0
+  near-target-extra-cooldown: 0
+  air-steer-strength: 0.008
+  air-max-horizontal-speed: 0.20
+  require-target-above-y: 0.5
+  air-stop-when-above-y: -1.0
+  air-same-level-y-tolerance: 0.45
+  air-below-range-y: 1.0
+  air-min-below-neighbors: 1
+
+force-wood-door-break: true
+force-wood-door-break-range: 1.8
+aggressive-ledge-chase: true
+aggressive-ledge-chase-stuck-ticks: 20
+aggressive-ledge-chase-push: 0.22

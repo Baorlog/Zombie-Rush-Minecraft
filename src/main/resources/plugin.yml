@@ -1,0 +1,92 @@
+name: ZombieRush
+version: 0.1.0
+main: com.baorlog.zombierush.ZombieRushPlugin
+api-version: "1.21"
+author: baorlog
+description: Spawn zombie waves around players for local L4D-style testing.
+
+commands:
+  zombie-start:
+    description: Start zombie rush spawning (optional max zombie override).
+    usage: /zombie-start [maxZombies]
+    permission: zombierush.control
+  zombie-stop:
+    description: Stop zombie rush spawning.
+    usage: /zombie-stop
+    permission: zombierush.control
+  zrreload:
+    description: Reload ZombieRush config.
+    usage: /zrreload
+    permission: zombierush.control
+  always-night:
+    description: Keep time locked to midnight.
+    usage: /always-night
+    permission: zombierush.control
+  always-day:
+    description: Keep time locked to daytime.
+    usage: /always-day
+    permission: zombierush.control
+  always-time-off:
+    description: Disable time lock and return to vanilla time progression.
+    usage: /always-time-off
+    permission: zombierush.control
+  give-zbow:
+    description: Give the special multi-shot bow.
+    usage: /give-zbow [player]
+    permission: zombierush.control
+  give-zautobow:
+    description: Give the auto-fire bow.
+    usage: /give-zautobow [player]
+    permission: zombierush.control
+  give-zpiercebow:
+    description: Give the heavy piercing bow.
+    usage: /give-zpiercebow [player]
+    permission: zombierush.control
+  give-zsword:
+    description: Give the special sweep sword.
+    usage: /give-zsword [player]
+    permission: zombierush.control
+  give-zbloodsword:
+    description: Give the blood sword (self-damage, huge sweep, fire/knockback).
+    usage: /give-zbloodsword [player]
+    permission: zombierush.control
+  give-zblastmace:
+    description: Give the blast mace (4-way smash explosion).
+    usage: /give-zblastmace [player]
+    permission: zombierush.control
+  give-zspear:
+    description: Give the war spear (frontline thrust + fatigue cycle).
+    usage: /give-zspear [player]
+    permission: zombierush.control
+  give-zhp:
+    description: Give custom healing flasks (4 hearts each, stackable).
+    usage: /give-zhp <player> [amount]
+    permission: zombierush.control
+  give-znade:
+    description: Give grenade items (frag, molotov, pipe bomb).
+    usage: /give-znade <frag|molotov|pipe> [player|amount] [amount]
+    permission: zombierush.control
+  spawn-zombie:
+    description: Queue finite zombie wave (same behavior as bell, configurable amount).
+    usage: /spawn-zombie [amount] [x y z]
+    permission: zombierush.control
+  spawn-spider:
+    description: Spawn special hunter spiders.
+    usage: /spawn-spider [count] [x y z]
+    aliases: [spider-spawn]
+    permission: zombierush.control
+  spawn-creeper:
+    description: Spawn special fast creepers.
+    usage: /spawn-creeper [count] [x y z]
+    aliases: [creeper-spawn]
+    permission: zombierush.control
+  spawn-skeleton:
+    description: Spawn special fast skeletons.
+    usage: /spawn-skeleton [count] [x y z]
+    aliases: [skeleton-spawn]
+    permission: zombierush.control
+
+permissions:
+  zombierush.control:
+    description: Allows controlling ZombieRush.
+    default: op

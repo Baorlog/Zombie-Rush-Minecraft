@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sun Mar 29 15:33:06 ICT 2026
+listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar>papermc-repo=
+listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom>papermc-repo=
